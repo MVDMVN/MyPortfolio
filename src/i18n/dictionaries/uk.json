@@ -35,7 +35,7 @@
       },
       {
         "title": "Передача ліда",
-        "text": "Лід іде туди, де він потрібен: Meta Pixel і Conversions API з дедуплікацією по event_id, конверсії Google Ads або CRM зі своєю бізнес-логікою.",
+        "text": "Лід іде туди, де він потрібен: Meta Pixel з event_id, щоб подія не задвоїлася з Conversions API, конверсії Google Ads або CRM зі своєю бізнес-логікою.",
         "tools": ["Meta Pixel", "CAPI", "Google Ads", "CRM"]
       },
       {
@@ -58,7 +58,7 @@
         "role": "Frontend & Integration Developer",
         "period": "жов 2024 - зараз",
         "points": [
-          "Трекери, S2S-постбеки, Facebook CAPI на VPS, передача лідів у CRM",
+          "Трекери, S2S-постбеки, Meta Pixel з event_id для дедуплікації з CAPI, передача лідів у CRM",
           "Підключення доменів до Cloudflare пачкою через скрипт: зона, A-запис, делегування NS, SSL",
           "Внутрішній дашборд для команди та інструкції для баєрів"
         ]

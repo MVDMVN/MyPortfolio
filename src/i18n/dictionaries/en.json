@@ -35,7 +35,7 @@
       },
       {
         "title": "Lead delivery",
-        "text": "The lead goes where it is needed: Meta Pixel and Conversions API with event_id deduplication, Google Ads conversions, or a CRM with custom business logic.",
+        "text": "The lead goes where it is needed: Meta Pixel with event_id so events don't double up with the Conversions API, Google Ads conversions, or a CRM with custom business logic.",
         "tools": ["Meta Pixel", "CAPI", "Google Ads", "CRM"]
       },
       {
@@ -58,7 +58,7 @@
         "role": "Frontend & Integration Developer",
         "period": "Oct 2024 – present",
         "points": [
-          "Trackers, S2S postbacks, Facebook CAPI on a VPS, lead delivery to CRMs",
+          "Trackers, S2S postbacks, Meta Pixel with event_id for CAPI deduplication, lead delivery to CRMs",
           "Domains connected to Cloudflare in bulk by script: zone, A record, NS delegation, SSL",
           "Internal dashboard for the team and documentation for media buyers"
         ]
