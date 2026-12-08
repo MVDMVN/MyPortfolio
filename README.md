@@ -1,6 +1,6 @@
 # Andrey Melnichuk · Portfolio
 
-One-page portfolio: Technical Integrator with a frontend background. Russian and English versions.
+One-page portfolio: Technical Integrator with a frontend background. Ukrainian and English versions.
 
 ## Stack
 

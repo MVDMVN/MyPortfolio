@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "title": "Андрій Мельничук · Технічний інтегратор",
+    "description": "Технічний інтегратор з досвідом фронтенду: офери, трекери Keitaro, Binom і AiO, S2S-постбеки, Facebook CAPI, передача лідів у CRM."
+  },
+  "nav": {
+    "workflow": "Як працюю",
+    "experience": "Досвід",
+    "skills": "Навички",
+    "contact": "Контакти",
+    "switchLanguageLabel": "Перемкнути на англійську"
+  },
+  "hero": {
+    "eyebrow": "Technical Integrator · віддалено",
+    "title": "Технічний інтегратор з досвідом фронтенду",
+    "lead": "Збираю офери, налаштовую трекери й постбеки, швидко розбираюся в нових інструментах.",
+    "facts": ["В арбітражі з 2024 року, крипто-офери", "Фронтенд з 2019 року: React, Next.js"],
+    "primaryAction": "Написати в Telegram",
+    "secondaryAction": "Завантажити CV",
+    "logTitle": "postback.log · приклад"
+  },
+  "workflow": {
+    "title": "Від офера до постбека",
+    "intro": "Що я беру на себе у зв'язці і де це було в роботі.",
+    "steps": [
+      {
+        "title": "Офер",
+        "text": "Збираю сторінки оферів на чистих HTML, CSS і JavaScript, коли потрібна легка й швидка сторінка, або SPA на React / Next.js, коли в офері є логіка. З ШІ-інструментами виходить швидше.",
+        "tools": ["HTML / CSS / JS", "React", "Next.js", "ШІ-інструменти"]
+      },
+      {
+        "title": "Трекер",
+        "text": "Підключаю офер до Keitaro, Binom або AiO: кампанії, офери, розподіл трафіку, кастомні макроси та S2S-постбеки між трекером, мережею й рекламним кабінетом.",
+        "tools": ["Keitaro", "Binom", "AiO"]
+      },
+      {
+        "title": "Передача ліда",
+        "text": "Лід іде туди, де він потрібен: Meta Pixel і Conversions API з дедуплікацією по event_id, конверсії Google Ads або CRM зі своєю бізнес-логікою.",
+        "tools": ["Meta Pixel", "CAPI", "Google Ads", "CRM"]
+      },
+      {
+        "title": "Пошук помилок",
+        "text": "Коли цифри не сходяться, проходжу ланцюжок по кроках: DevTools у браузері, логи трекера, відповіді на постбеки, перевірка гео й клоаки в Octo Browser з проксі.",
+        "tools": ["DevTools", "Octo Browser", "Проксі"]
+      },
+      {
+        "title": "Нові інструменти",
+        "text": "Запускаю новий інструмент за документацією. AiO не мав публічного API для рутини, тож я розібрав внутрішній API через DevTools і написав скрипти для масового завантаження вайтів і правил розподілу.",
+        "tools": ["Документація API", "DevTools", "Скрипти"]
+      }
+    ]
+  },
+  "experience": {
+    "title": "Досвід",
+    "jobs": [
+      {
+        "company": "LeadAR",
+        "role": "Frontend & Integration Developer",
+        "period": "жов 2024 - зараз",
+        "points": [
+          "Трекери, S2S-постбеки, Facebook CAPI на VPS, передача лідів у CRM",
+          "Підключення доменів до Cloudflare пачкою через скрипт: зона, A-запис, делегування NS, SSL",
+          "Внутрішній дашборд для команди та інструкції для баєрів"
+        ]
+      },
+      {
+        "company": "StarNavi (MagicHow)",
+        "role": "React Developer",
+        "period": "гру 2022 - гру 2023",
+        "points": [
+          "Вебзастосунок, який перетворює запис екрана на покрокову інструкцію: Next.js, React Query, React Hook Form",
+          "Застосунок на React Native для окремого проєкту"
+        ]
+      },
+      {
+        "company": "ASBIS (Breezy)",
+        "role": "Frontend Developer",
+        "period": "кві 2022 - гру 2022",
+        "points": ["Лендинги та верстка компонентів на Vue.js"]
+      },
+      {
+        "company": "Citrus.ua",
+        "role": "Frontend Developer",
+        "period": "жов 2019 - січ 2022",
+        "points": ["Компоненти в Storybook для React-версії магазину, промолендинги"]
+      }
+    ]
+  },
+  "skills": {
+    "title": "Навички",
+    "groups": [
+      {
+        "title": "Трекінг та інтеграції",
+        "items": [
+          "Keitaro",
+          "Binom",
+          "AiO",
+          "S2S-постбеки",
+          "UTM",
+          "Meta Pixel",
+          "Facebook CAPI",
+          "Конверсії Google Ads",
+          "Інтеграції з CRM"
+        ]
+      },
+      {
+        "title": "Інфраструктура",
+        "items": ["Домени", "Cloudflare DNS і SSL", "VPS", "Apache", "SSH", "Git"]
+      },
+      {
+        "title": "Фронтенд",
+        "items": ["JavaScript", "TypeScript", "React", "Next.js", "React Query", "SCSS", "React Native"]
+      }
+    ]
+  },
+  "contact": {
+    "title": "Контакти",
+    "text": "Розглядаю тільки віддалену роботу. Найшвидше відповідаю в Telegram.",
+    "telegram": "Telegram",
+    "email": "Пошта",
+    "github": "GitHub"
+  },
+  "footer": {
+    "copyright": "© 2026 Андрій Мельничук"
+  },
+  "notFound": {
+    "title": "Сторінку не знайдено",
+    "backHome": "На головну"
+  }
+}

@@ -1,6 +1,6 @@
 # MyPortfolio
 
-Портфолио Андрея: одна страница, тёмная тема, RU и EN, деплой на Vercel.
+Портфолио Андрея: одна страница, тёмная тема, UA (украинский) и EN, деплой на Vercel.
 Цель: ссылка в откликах на вакансии Technical Integrator в арбитраже и iGaming
 (вилка $1200-2500, только удалёнка).
 
@@ -55,10 +55,10 @@ Modules, motion (motion.dev, импорт из `motion/react`), `next/font`
 
 ```
 src/
-  proxy.ts               "/" → /en или /ru: сначала cookie preferredLocale, потом Accept-Language (uk → ru)
+  proxy.ts               "/" → /en или /uk: сначала cookie preferredLocale, потом Accept-Language (ru → uk); старые /ru → 308 на /uk
   i18n/config.ts         locales, defaultLocale, isLocale
   i18n/getDictionary.ts  словарь текущего языка через next/root-params (только сервер)
-  i18n/dictionaries/     en.json, ru.json — весь текст страницы
+  i18n/dictionaries/     en.json, uk.json — весь текст страницы
   app/[lang]/            корневой layout (шрифты, метаданные, generateStaticParams), page, not-found
   components/<Name>/     Name.tsx + Name.module.scss, один компонент на папку
   styles/                _tokens.scss (цвета, отступы), _mixins.scss, globals.scss
@@ -69,7 +69,7 @@ DESIGN.md                стиль: палитра, шрифты, отступ�
 
 - Текст живёт только в словарях. `Record<Locale, () => Promise<Dictionary>>`
   в `getDictionary.ts` заставляет TypeScript падать, если формы `en.json` и
-  `ru.json` разошлись.
+  `uk.json` разошлись.
 - SCSS-модули подключают общие файлы как `@use "tokens" as *;` благодаря
   `sassOptions.loadPaths` в `next.config.ts`.
 - Клиентские компоненты только там, где нужна анимация или браузер:
@@ -80,7 +80,7 @@ DESIGN.md                стиль: палитра, шрифты, отступ�
 ## Страница (сверху вниз)
 
 1. Шапка: логотип (три цветные полоски как строки кода), меню 16px/600,
-   тумблер языка RU ◯ EN, под шапкой тонкая полоса-градиент «воронки».
+   тумблер языка UA ◯ EN, под шапкой тонкая полоса-градиент «воронки».
 2. Hero: «Технический интегратор с опытом фронтенда», подзаголовок, два
    факта-чипа, кнопки Telegram и «Скачать CV», справа окно `postback.log`
    со строками, которые появляются по очереди.
@@ -94,10 +94,16 @@ DESIGN.md                стиль: палитра, шрифты, отступ�
 Цвета воронки: синий `#3D8BFF` (клик) → зелёный `#3EE07A` (лид) →
 оранжевый `#FF6A3D` (депозит). Только тонкими линиями, не заливками.
 
+## Язык (с 2026-12-08)
+
+Вторая версия — украинская (`uk`), русской больше нет: ученик везде общается
+по-украински. Подпись на тумблере — «UA» (код языка `uk`, но «UK» читается как
+Британия). Старые ссылки `/ru` из отправленных CV ведут 308-редиректом на `/uk`.
+
 ## Подводные камни, на которые уже наступили
 
 - **Смена языка — только полной загрузкой страницы** (`window.location.assign`
-  в `LanguageSwitch.tsx`), не `router.push` и не `next/link`. У `/en` и `/ru`
+  в `LanguageSwitch.tsx`), не `router.push` и не `next/link`. У `/en` и `/uk`
   разные корневые layout'ы, а Cache Components держат ушедшую страницу
   скрытой в React `<Activity>`. При клиентском переходе новая страница
   открывалась прокрученной в середину (~2700px). Предупреждение линтера

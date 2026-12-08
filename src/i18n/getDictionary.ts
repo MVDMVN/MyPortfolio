@@ -5,10 +5,10 @@ import type englishDictionary from "./dictionaries/en.json";
 
 export type Dictionary = typeof englishDictionary;
 
-// The Record type makes TypeScript check that ru.json has exactly the same shape as en.json
+// The Record type makes TypeScript check that uk.json has exactly the same shape as en.json
 const dictionaryLoaders: Record<Locale, () => Promise<Dictionary>> = {
   en: () => import("./dictionaries/en.json").then((module) => module.default),
-  ru: () => import("./dictionaries/ru.json").then((module) => module.default),
+  uk: () => import("./dictionaries/uk.json").then((module) => module.default),
 };
 
 // Reads the locale from the root segment app/[lang] without prop drilling.

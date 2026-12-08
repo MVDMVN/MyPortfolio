@@ -33,7 +33,7 @@ export async function generateMetadata(): Promise<Metadata> {
     icons: { icon: "/icon.svg" },
     alternates: {
       canonical: `/${locale}`,
-      languages: { en: "/en", ru: "/ru" },
+      languages: { en: "/en", uk: "/uk" },
     },
     openGraph: {
       title: dictionary.meta.title,

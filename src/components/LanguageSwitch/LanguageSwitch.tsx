@@ -15,7 +15,7 @@ const knobSlideDurationMs = 250;
 // A link styled as a toggle. With JavaScript the knob first slides to the other side,
 // then the browser loads the other language version. Without JavaScript it is a plain link.
 //
-// Why a full page load and not router.push: /en and /ru have separate root layouts
+// Why a full page load and not router.push: /en and /uk have separate root layouts
 // (<html lang> differs). A client-side push kept the old page mounted but hidden
 // (Cache Components keep visited routes in React <Activity>), and the scroll position
 // ended up in the middle of the new page. A full load starts the page cleanly at the top.
@@ -54,8 +54,8 @@ export function LanguageSwitch({ currentLocale, label }: LanguageSwitchProps) {
       aria-label={label}
       onClick={handleClick}
     >
-      <span className={styles.option} data-active={shownLocale === "ru"}>
-        RU
+      <span className={styles.option} data-active={shownLocale === "uk"}>
+        UA
       </span>
       <span className={styles.track} aria-hidden="true">
         <span className={styles.knob} />
